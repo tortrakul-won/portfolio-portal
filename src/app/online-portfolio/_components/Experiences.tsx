@@ -25,7 +25,7 @@ export default function Experiences() {
           on-demand Excel error reports via API.
         </li>
         <li>
-          Owned full <HL>SDLC</HL> from design through SIT/UAT to production go-live — containerized via Docker/Podman, managed configs via
+          Owned full <HL>SDLC</HL> from design through SIT/UAT to production go-live, containerized via Docker/Podman, managed configs via
           Kubernetes ConfigMaps and HashiCorp Vault, per Change Management.
         </li>
         <div className="hidden lg:block border-b-2 pb-4 border-pink border-dashed">
@@ -50,11 +50,11 @@ export default function Experiences() {
       </h3>
       <ul className="list-disc list-inside [&>*]:mb-2">
         <li>
-          Developed an <HL>automated order fulfillment system</HL> using C#, Hangfire, and Quartz — auto-updating transaction statuses to{" "}
+          Developed an <HL>automated order fulfillment system</HL> using C#, Hangfire, and Quartz, auto-updating transaction statuses to{" "}
           {'"Ready to Ship"'} on configurable time triggers.
         </li>
         <li>
-          <HL>Redesigned the Sale Page frontend </HL>using ASP.NET MVC and jQuery — unified product cards, smart stock-based variant selection,
+          <HL>Redesigned the Sale Page frontend </HL>using ASP.NET MVC and jQuery, unified product cards, smart stock-based variant selection,
           improved UX within a legacy stack.
         </li>
         <li>
@@ -83,11 +83,11 @@ export default function Experiences() {
       </h3>
       <ul className="list-disc list-inside [&>*]:mb-2">
         <li>
-          Built an internal host-to-host <HL>financial transaction system</HL> with bank stakeholders — researched the optimal solution and delivered
+          Built an internal host-to-host <HL>financial transaction system</HL> with bank stakeholders, researched the optimal solution and delivered
           it with a .NET/Vue.js team.
         </li>
         <li>
-          Designed a <HL>worklist distribution system</HL> on .NET, AWS SQS and Lambda to automate task assignment — researched and prototyped to
+          Designed a <HL>worklist distribution system</HL> on .NET, AWS SQS and Lambda to automate task assignment, researched and prototyped to
           work around system limitations.
         </li>
         <li>

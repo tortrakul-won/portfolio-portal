@@ -11,8 +11,8 @@ export default function NotableProjects() {
       </h3>
       <p>
         Embedded smart-alarm display on an <HL>ESP32-S3</HL> microcontroller (C++/Arduino), AI-paired end-to-end with full ownership of architecture
-        and debugging. Implemented Wi-Fi asset sync and OTA against a self-hosted fly.io server — swapped mbedTLS for wolfSSL after a TLS memory
-        bug — and fixed low-level failures (DMA bounce-buffer crashes, audio/USB sync), each documented in a written postmortem.
+        and debugging. Implemented Wi-Fi asset sync and OTA against a self-hosted fly.io server, swapped mbedTLS for wolfSSL after a TLS memory
+        bug, and fixed low-level failures (DMA bounce-buffer crashes, audio/USB sync), each documented in a written postmortem.
       </p>
       <h3 className="flex justify-between w-full text-sm lg:text-lg font-semibold">
         <span className="w-2/3">
@@ -27,7 +27,7 @@ export default function NotableProjects() {
         <span className="w-1/3 text-[12px] lg:text-lg text-end">May 2026 - Jun 2026</span>
       </h3>
       <p>
-        Full-stack short-term space-rental marketplace for Thailand — <HL>Go</HL> (chi, sqlc, pgx) REST API and <HL>Vue 3</HL>/TypeScript frontend,
+        Full-stack short-term space-rental marketplace for Thailand, <HL>Go</HL> (chi, sqlc, pgx) REST API and <HL>Vue 3</HL>/TypeScript frontend,
         AI-paired end-to-end with full ownership of architecture and code review. Modeled owner/renter roles, a booking state machine, R2 file
         uploads, and Thai tax-invoice generation (VAT, PDF via Gotenberg); shipped via feature-branch/PR workflow across 130+ commits on{" "}
         <a className="underline" target="_blank" href="https://github.com/tortrakul-won/rentspace-frontend">
@@ -58,8 +58,8 @@ export default function NotableProjects() {
         <span className="w-1/3 text-[12px] lg:text-lg text-end">Jun 2023 - Aug 2023</span>
       </h3>
       <p>
-        Built front-end and back-end for a platform matching schools with volunteers teaching after-school subjects — <HL>React</HL>, MUI,
-        React-Router-DOM and NestJS, <HL>Prisma</HL> — adapting quickly to a predetermined stack while coordinating volunteer scheduling.
+        Built front-end and back-end for a platform matching schools with volunteers teaching after-school subjects, <HL>React</HL>, MUI,
+        React-Router-DOM and NestJS, <HL>Prisma</HL>, adapting quickly to a predetermined stack while coordinating volunteer scheduling.
       </p>
     </>
   );
