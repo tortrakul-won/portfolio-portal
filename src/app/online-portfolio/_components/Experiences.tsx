@@ -9,24 +9,28 @@ export default function Experiences() {
         <span className="w-2/3">
           <HL>Full-stack Software Engineer</HL>, FWD Life Insurance Public Co., Ltd.
         </span>
-        <span className="w-1/3 text-[12px] lg:text-lg text-end">May 2025 - Present</span>
+        <span className="w-1/3 text-[12px] lg:text-lg text-end">May 2025 - Nov 2026</span>
       </h3>
       <ul className="list-disc list-inside [&>*]:mb-2">
         <li>
           Architected a Publisher/Subscriber microservice using <HL>RabbitMQ</HL> to sync enterprise data with Auth0, managing user lifecycle (CUD)
-          across two business flows (LA, IL).
-        </li>
-        <li>
-          Developed an extensible framework utilizing the <HL>Strategy Pattern</HL> with Generic Interfaces and KeyedServices, allowing the core
-          service to support multiple business logic implementations interchangeably.
+          across two business flows (LA, IL), extensible through the <HL>Strategy Pattern</HL> with Generic Interfaces and KeyedServices.
         </li>
         <li>
           Engineered a resilient error-handling system using Dead Letter Queues (DLQ) for row-level failures, ensuring partial batch success with
           on-demand Excel error reports via API.
         </li>
         <li>
-          Owned full <HL>SDLC</HL> from design through SIT/UAT to production go-live, containerized via Docker/Podman, managed configs via
-          Kubernetes ConfigMaps and HashiCorp Vault, per Change Management.
+          Delivered the service from design through SIT/UAT to go-live, containerized via Docker/Podman with configs managed via Kubernetes
+          ConfigMaps and HashiCorp Vault.
+        </li>
+        <li>
+          Took full ownership of one service&apos;s move to a new internal <HL>notification system</HL>: updated and tested all affected endpoints,
+          configuration and secrets, and prepared change documentation.
+        </li>
+        <li>
+          Led its production release together with the annual database password reset, coordinating IT Operations and IT Security and presenting to
+          the Change Committee.
         </li>
         <div className="hidden lg:block border-b-2 pb-4 border-pink border-dashed">
           <div>
